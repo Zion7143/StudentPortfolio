@@ -1,0 +1,1121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rolan Amoyo · IT Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Custom cursor -->
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+    <!-- Floating particles (CSS-animated) -->
+    <div class="particles" aria-hidden="true">
+      <span class="p p1"></span><span class="p p2"></span
+      ><span class="p p3"></span> <span class="p p4"></span
+      ><span class="p p5"></span><span class="p p6"></span>
+      <span class="p p7"></span><span class="p p8"></span
+      ><span class="p p9"></span> <span class="p p10"></span
+      ><span class="p p11"></span><span class="p p12"></span>
+    </div>
+
+    <!-- ===== STICKY NAV ===== -->
+    <header id="site-header">
+      <nav class="nav-inner">
+        <a href="#home" class="nav-logo">
+          <span class="logo-bracket">[</span>rolan<span class="logo-accent"
+            >.</span
+          >dev<span class="logo-bracket">]</span>
+        </a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox" />
+        <label for="nav-toggle" class="nav-hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </label>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">~/Home</a></li>
+          <li><a href="#about">~/About</a></li>
+          <li><a href="#education">~/Education</a></li>
+          <li><a href="#skills">~/Skills</a></li>
+          <li><a href="#projects">~/Projects</a></li>
+          <li><a href="#certificates">~/Certificates</a></li>
+          <li><a href="#gallery">~/Gallery</a></li>
+          <li><a href="#resume">~/Resume</a></li>
+          <li><a href="#contact" class="nav-cta">./Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ===== HERO ===== -->
+      <section id="home" class="hero">
+        <div class="hero-grid-bg" aria-hidden="true"></div>
+        <div class="glow glow-1" aria-hidden="true"></div>
+        <div class="glow glow-2" aria-hidden="true"></div>
+        <div class="glow glow-3" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span class="terminal-prompt">$ WhoAmI</span>
+          </div>
+          <h1 class="hero-name">
+            Rolan<br /><span class="hero-name-accent">Amoyo</span>
+          </h1>
+          <div class="hero-roles">
+            <span class="role-prefix">I build</span>
+            <span class="typewriter-wrap">
+              <span class="typewriter">AI Systems &amp; Web Experiences</span>
+            </span>
+          </div>
+          <p class="hero-motto">
+            <span class="mono-green">"</span>The best code is invisible — it
+            just works, elegantly.<span class="mono-green">"</span>
+          </p>
+          <div class="hero-actions">
+            <a href="#about" class="btn-primary"
+              ><i class="fas fa-terminal"></i> Learn More</a
+            >
+            <a href="#projects" class="btn-ghost"
+              ><i class="fas fa-code-branch"></i> View Work</a
+            >
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-num">5+</span
+              ><span class="stat-label">Technologies</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-num">4+</span
+              ><span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-num">3yr</span
+              ><span class="stat-label">Learning IT</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-avatar-wrap">
+          <div class="avatar-ring">
+            <div class="avatar-core">
+              <img src="Images/ID.jpg" class="avatar-img" alt="Rolan Amoyo" />
+            </div>
+            <div class="orbit-badge ob-1"><i class="fab fa-python"></i></div>
+            <div class="orbit-badge ob-2"><i class="fas fa-brain"></i></div>
+            <div class="orbit-badge ob-3">
+              <i class="fas fa-network-wired"></i>
+            </div>
+            <div class="orbit-badge ob-4"><i class="fab fa-react"></i></div>
+          </div>
+          <figcaption class="sr-only">
+            Rolan Amoyo — IT Student &amp; Developer
+          </figcaption>
+        </figure>
+
+        <div class="scroll-hint" aria-hidden="true">
+          <span>scroll</span>
+          <div class="scroll-line"></div>
+        </div>
+      </section>
+
+      <!-- ===== ABOUT ===== -->
+      <section id="about">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-tag">01 / about</span>
+            <h2 class="section-title">About Me</h2>
+          </header>
+          <div class="about-grid">
+            <article class="card card-info">
+              <div class="card-label">personal.json</div>
+              <div class="info-table">
+                <div class="info-row">
+                  <span class="info-key"
+                    ><i class="fas fa-id-card"></i> Name</span
+                  ><span class="info-val">Rolan Castillo Amoyo</span>
+                </div>
+                <div class="info-row">
+                  <span class="info-key"
+                    ><i class="fas fa-birthday-cake"></i> Age</span
+                  ><span class="info-val">22</span>
+                </div>
+                <div class="info-row">
+                  <span class="info-key"
+                    ><i class="fas fa-map-marker-alt"></i> Address</span
+                  ><span class="info-val"
+                    >Bislig City, Surigao del Sur, PH</span
+                  >
+                </div>
+                <div class="info-row">
+                  <span class="info-key"
+                    ><i class="fas fa-graduation-cap"></i> Course</span
+                  ><span class="info-val"
+                    >BS Information Technology · 3rd Year</span
+                  >
+                </div>
+                <div class="info-row">
+                  <span class="info-key"
+                    ><i class="fas fa-university"></i> School</span
+                  ><span class="info-val">De La Salle John Bosco College</span>
+                </div>
+                <div class="info-row">
+                  <span class="info-key"
+                    ><i class="fas fa-envelope"></i> Email</span
+                  ><span class="info-val">lancecastilloamoyo7@gmail.com</span>
+                </div>
+                <div class="info-row">
+                  <span class="info-key"
+                    ><i class="fas fa-phone"></i> Phone</span
+                  ><span class="info-val">+63 927 430 3398</span>
+                </div>
+              </div>
+            </article>
+            <div class="about-right">
+              <article class="card card-bio">
+                <div class="card-label">bio.md</div>
+                <h3>Who I Am</h3>
+                <p>
+                  I'm a passionate IT student with a deep interest in
+                  <strong>Machine Learning, AI, and Web Development</strong>. I
+                  love turning complex problems into clean, efficient solutions
+                  — whether that's training a neural network, building a
+                  responsive UI, or architecting a network. I thrive at the
+                  intersection of code and creativity.
+                </p>
+              </article>
+              <article class="card card-goals">
+                <div class="card-label">goals.md</div>
+                <h3>Career Goals</h3>
+                <p>
+                  To become a <strong>Full-Stack AI Engineer</strong> who builds
+                  intelligent systems that are both powerful and human-centered.
+                  I aim to bridge the gap between deep learning research and
+                  production-ready applications that solve real-world
+                  challenges.
+                </p>
+                <div class="goals-tags">
+                  <span class="gtag">AI/ML Engineer</span>
+                  <span class="gtag">Full-Stack Dev</span>
+                  <span class="gtag">Open Source</span>
+                  <span class="gtag">Research</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== EDUCATION ===== -->
+      <section id="education" class="section-alt">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-tag">02 / education</span>
+            <h2 class="section-title">Educational Background</h2>
+          </header>
+          <div class="timeline">
+            <article class="tl-item">
+              <div class="tl-dot"><i class="fas fa-school"></i></div>
+              <div class="tl-card card">
+                <div class="tl-period">2008 – 2015</div>
+                <h3>Elementary</h3>
+                <p class="tl-school">Plaza Central Elementary School</p>
+                <p class="tl-desc">
+                  Graduated as 8th Honorable Mention. Built strong academic
+                  foundations in mathematics and science.
+                </p>
+              </div>
+            </article>
+            <article class="tl-item">
+              <div class="tl-dot"><i class="fas fa-book-open"></i></div>
+              <div class="tl-card card">
+                <div class="tl-period">2015 – 2019</div>
+                <h3>Junior High School</h3>
+                <p class="tl-school">Tabon M. Estrella National High School</p>
+                <p class="tl-desc">
+                  CSS NC2 Passer — developed early technical skills in computer
+                  systems servicing.
+                </p>
+              </div>
+            </article>
+            <article class="tl-item">
+              <div class="tl-dot"><i class="fas fa-flask"></i></div>
+              <div class="tl-card card">
+                <div class="tl-period">2019 – 2021</div>
+                <h3>Senior High School (STEM)</h3>
+                <p class="tl-school">Tabon M. Estrella National High School</p>
+                <p class="tl-desc">
+                  Pursued STEM track, cementing foundations in math, science,
+                  and critical thinking.
+                </p>
+              </div>
+            </article>
+            <article class="tl-item">
+              <div class="tl-dot"><i class="fas fa-laptop-code"></i></div>
+              <div class="tl-card card">
+                <div class="tl-period">2021 – 2025</div>
+                <h3>College — BS Computer Science</h3>
+                <p class="tl-school">University of Southeastern Philippines</p>
+                <p class="tl-desc">
+                  Dean's Lister. Dove into algorithms, data structures, AI, and
+                  full-stack development.
+                </p>
+                <span class="tl-badge">Dean's List</span>
+              </div>
+            </article>
+            <article class="tl-item tl-current">
+              <div class="tl-dot pulse">
+                <i class="fas fa-graduation-cap"></i>
+              </div>
+              <div class="tl-card card">
+                <div class="tl-period">2025 – Present</div>
+                <h3>College — BS Information Technology</h3>
+                <p class="tl-school">De La Salle John Bosco College</p>
+                <p class="tl-desc">
+                  Currently pursuing BSIT. Focusing on AI/ML, Networking, and
+                  advanced web development. Dean's Lister.
+                </p>
+                <span class="tl-badge tl-badge-active">● Current</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SKILLS ===== -->
+      <section id="skills">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-tag">03 / skills</span>
+            <h2 class="section-title">Skills &amp; Tools</h2>
+          </header>
+          <div class="skills-grid">
+            <article class="card skills-technical">
+              <div class="card-label">technical_skills.py</div>
+              <h3><i class="fas fa-code"></i> Technical Skills</h3>
+              <div class="skill-bars">
+                <div class="skill-item">
+                  <div class="skill-meta">
+                    <span>HTML &amp; CSS</span
+                    ><span class="skill-pct">94%</span>
+                  </div>
+                  <div class="bar-track">
+                    <div class="bar-fill" style="--pct: 94%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-meta">
+                    <span>JavaScript</span><span class="skill-pct">78%</span>
+                  </div>
+                  <div class="bar-track">
+                    <div class="bar-fill" style="--pct: 78%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-meta">
+                    <span>ReactJS</span><span class="skill-pct">72%</span>
+                  </div>
+                  <div class="bar-track">
+                    <div class="bar-fill" style="--pct: 72%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-meta">
+                    <span>Python</span><span class="skill-pct">85%</span>
+                  </div>
+                  <div class="bar-track">
+                    <div class="bar-fill" style="--pct: 85%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-meta">
+                    <span>Machine Learning / AI</span
+                    ><span class="skill-pct">70%</span>
+                  </div>
+                  <div class="bar-track">
+                    <div class="bar-fill" style="--pct: 70%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-meta">
+                    <span>PHP</span><span class="skill-pct">65%</span>
+                  </div>
+                  <div class="bar-track">
+                    <div class="bar-fill" style="--pct: 65%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-meta">
+                    <span>Networking / CCNA</span
+                    ><span class="skill-pct">68%</span>
+                  </div>
+                  <div class="bar-track">
+                    <div class="bar-fill" style="--pct: 68%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-meta">
+                    <span>UI/UX (Figma)</span><span class="skill-pct">80%</span>
+                  </div>
+                  <div class="bar-track">
+                    <div class="bar-fill" style="--pct: 80%"></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <div class="skills-right">
+              <article class="card skills-software">
+                <div class="card-label">software_stack.sh</div>
+                <h3><i class="fas fa-tools"></i> Software &amp; Tools</h3>
+                <div class="tool-grid">
+                  <div class="tool-badge">
+                    <i class="fab fa-python"></i><span>Python</span>
+                  </div>
+                  <div class="tool-badge">
+                    <i class="fas fa-brain"></i><span>TensorFlow</span>
+                  </div>
+                  <div class="tool-badge">
+                    <i class="fab fa-react"></i><span>ReactJS</span>
+                  </div>
+                  <div class="tool-badge">
+                    <i class="fab fa-js"></i><span>JavaScript</span>
+                  </div>
+                  <div class="tool-badge">
+                    <i class="fab fa-php"></i><span>PHP</span>
+                  </div>
+                  <div class="tool-badge">
+                    <i class="fab fa-git-alt"></i><span>Git/GitHub</span>
+                  </div>
+                  <div class="tool-badge">
+                    <i class="fas fa-vector-square"></i><span>Figma</span>
+                  </div>
+                  <div class="tool-badge">
+                    <i class="fas fa-network-wired"></i><span>Networking</span>
+                  </div>
+                  <div class="tool-badge">
+                    <i class="fas fa-database"></i><span>MySQL</span>
+                  </div>
+                  <div class="tool-badge">
+                    <i class="fas fa-code"></i><span>VS Code</span>
+                  </div>
+                </div>
+              </article>
+              <article class="card skills-soft">
+                <div class="card-label">soft_skills.json</div>
+                <h3><i class="fas fa-users"></i> Soft Skills</h3>
+                <div class="soft-tags">
+                  <span class="soft-tag">Leadership</span>
+                  <span class="soft-tag">Teamwork</span>
+                  <span class="soft-tag">Communication</span>
+                  <span class="soft-tag">Critical Thinking</span>
+                  <span class="soft-tag">Problem Solving</span>
+                  <span class="soft-tag">Time Management</span>
+                  <span class="soft-tag">Adaptability</span>
+                  <span class="soft-tag">Empathy</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== PROJECTS ===== -->
+      <section id="projects" class="section-alt">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-tag">04 / projects</span>
+            <h2 class="section-title">Projects</h2>
+          </header>
+          <div class="project-grid">
+            <article
+              class="project-card card"
+              onclick="
+                openModal(
+                  'Images/Stress.jpg',
+                  'Stress Detection System',
+                  'Python · TensorFlow · OpenCV · CNN',
+                )
+              "
+            >
+              <div class="proj-img">
+                <img
+                  src="Images/Stress.jpg"
+                  alt="Stress Detection System"
+                  class="project-screenshot"
+                />
+                <div class="proj-overlay">
+                  <i class="fas fa-expand-alt"></i>
+                  <span>View Project</span>
+                </div>
+              </div>
+              <div class="proj-body">
+                <span class="proj-status status-live">● Live</span>
+                <h3>Stress Detection System</h3>
+                <p>
+                  Convolutional neural network that classifies human stress
+                  levels from facial images in real time. Trained on FER-2013
+                  dataset with 73% accuracy.
+                </p>
+                <div class="proj-tech">
+                  <span>Python</span><span>TensorFlow</span><span>OpenCV</span
+                  ><span>CNN</span>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="project-card card"
+              onclick="
+                openModal(
+                  'Images/IoT.jpg',
+                  'IoT Smart Home Dashboard',
+                  'React · MQTT · Node.js · Chart.js',
+                )
+              "
+            >
+              <div class="proj-img">
+                <img
+                  src="Images/IoT.jpg"
+                  alt="IoT Smart Home Dashboard"
+                  class="project-screenshot"
+                />
+                <div class="proj-overlay">
+                  <i class="fas fa-expand-alt"></i>
+                  <span>View Project</span>
+                </div>
+              </div>
+              <div class="proj-body">
+                <span class="proj-status status-proto">⚙ Prototype</span>
+                <h3>IoT Smart Home Dashboard</h3>
+                <p>
+                  Real-time dashboard to monitor and control home IoT devices.
+                  Features live sensor data, alerts, and a responsive control
+                  interface.
+                </p>
+                <div class="proj-tech">
+                  <span>React</span><span>MQTT</span><span>Node.js</span
+                  ><span>Chart.js</span>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="project-card card"
+              onclick="
+                openModal(
+                  'Images/Student.jpg',
+                  'Student Management System',
+                  'PHP · MySQL · JavaScript · CSS',
+                )
+              "
+            >
+              <div class="proj-img">
+                <img
+                  src="Images/Student.jpg"
+                  alt="Student Management System"
+                  class="project-screenshot"
+                />
+                <div class="proj-overlay">
+                  <i class="fas fa-expand-alt"></i>
+                  <span>View Project</span>
+                </div>
+              </div>
+              <div class="proj-body">
+                <span class="proj-status status-complete">✔ Complete</span>
+                <h3>Student Management System</h3>
+                <p>
+                  Full-stack web app for managing student records, grades, and
+                  enrollment. Features role-based access for admin, faculty, and
+                  students.
+                </p>
+                <div class="proj-tech">
+                  <span>PHP</span><span>MySQL</span><span>JavaScript</span
+                  ><span>CSS</span>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="project-card card"
+              onclick="
+                openModal(
+                  'Images/Attendance.png',
+                  'Attendance Monitoring System',
+                  'Python · face_recognition · SQLite · Flask',
+                )
+              "
+            >
+              <div class="proj-img">
+                <img
+                  src="Images/Attendance.png"
+                  alt="Attendance Monitoring System"
+                  class="project-screenshot"
+                />
+                <div class="proj-overlay">
+                  <i class="fas fa-expand-alt"></i>
+                  <span>View Project</span>
+                </div>
+              </div>
+              <div class="proj-body">
+                <span class="proj-status status-research">🔬 Research</span>
+                <h3>Attendance Monitoring System</h3>
+                <p>
+                  Automated attendance tracking using face recognition.
+                  Eliminates manual logging and generates exportable reports for
+                  faculty.
+                </p>
+                <div class="proj-tech">
+                  <span>Python</span><span>face_recognition</span
+                  ><span>SQLite</span><span>Flask</span>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="project-card card"
+              onclick="
+                openModal(
+                  'Images/Network.png',
+                  'Network Topology Simulator',
+                  'Cisco Packet Tracer · CSS',
+                )
+              "
+            >
+              <div class="proj-img">
+                <img
+                  src="Images/Network.png"
+                  alt="Network Topology Simulator"
+                  class="project-screenshot"
+                />
+                <div class="proj-overlay">
+                  <i class="fas fa-expand-alt"></i>
+                  <span>View Project</span>
+                </div>
+              </div>
+              <div class="proj-body">
+                <span class="proj-status status-complete">✔ Complete</span>
+                <h3>Network Topology Simulator</h3>
+                <p>
+                  Visual network design tool where users can drag-and-drop
+                  routers, switches, and hosts, then simulate packet routing
+                  paths.
+                </p>
+                <div class="proj-tech">
+                  <span>Cisco Packet Tracer</span>
+                  <span>CSS</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card card card-cta-project">
+              <div class="proj-img proj-img-more">
+                <i class="fab fa-github github-icon"></i>
+              </div>
+              <div class="proj-body">
+                <h3>More on GitHub</h3>
+                <p>
+                  Explore all my open-source repositories, experiments, and side
+                  projects on GitHub.
+                </p>
+                <a
+                  href="https://github.com/Zion7143"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-primary btn-sm"
+                  ><i class="fab fa-github"></i> /itszion</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== MODAL LIGHTBOX ===== -->
+      <div
+        class="modal"
+        id="projectModal"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Project preview"
+      >
+        <span class="modal-close" onclick="closeModal()" title="Close"
+          >&times;</span
+        >
+        <div class="modal-content">
+          <img id="modalImg" src="" alt="Project screenshot" />
+          <div class="modal-caption">
+            <strong id="modalTitle"></strong>
+            <span id="modalTech" class="modal-tech-row"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== CERTIFICATES ===== -->
+      <section id="certificates">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-tag">05 / certs</span>
+            <h2 class="section-title">Certificates &amp; Achievements</h2>
+          </header>
+          <div class="cert-grid">
+            <article class="cert-card card">
+              <div class="cert-icon-wrap">
+                <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+              </div>
+              <h4>Frontend Mastery</h4>
+              <p class="cert-issuer">Google · 2024</p>
+              <p class="cert-desc">
+                Advanced CSS, Web Accessibility, and Performance Optimization.
+              </p>
+            </article>
+            <article class="cert-card card">
+              <div class="cert-icon-wrap">
+                <div class="cert-icon"><i class="fas fa-trophy"></i></div>
+              </div>
+              <h4>Huawei ICT Competition</h4>
+              <p class="cert-issuer">Huawei · 2022</p>
+              <p class="cert-desc">
+                Regional-level participant in network and cloud computing
+                challenge.
+              </p>
+            </article>
+            <article class="cert-card card">
+              <div class="cert-icon-wrap">
+                <div class="cert-icon"><i class="fas fa-brain"></i></div>
+              </div>
+              <h4>Machine Learning Foundations</h4>
+              <p class="cert-issuer">Coursera / DeepLearning.AI · 2023</p>
+              <p class="cert-desc">
+                Supervised learning, regression, classification, neural
+                networks.
+              </p>
+            </article>
+            <article class="cert-card card">
+              <div class="cert-icon-wrap">
+                <div class="cert-icon">
+                  <i class="fas fa-network-wired"></i>
+                </div>
+              </div>
+              <h4>Cisco CCNA — Intro</h4>
+              <p class="cert-issuer">Cisco Networking Academy · 2023</p>
+              <p class="cert-desc">
+                Network fundamentals, IP addressing, routing, and switching
+                protocols.
+              </p>
+            </article>
+            <article class="cert-card card">
+              <div class="cert-icon-wrap">
+                <div class="cert-icon"><i class="fas fa-medal"></i></div>
+              </div>
+              <h4>Dean's List</h4>
+              <p class="cert-issuer">University · 2021–2025</p>
+              <p class="cert-desc">
+                Consistently ranked in the top academic performers each
+                semester.
+              </p>
+            </article>
+            <article class="cert-card card">
+              <div class="cert-icon-wrap">
+                <div class="cert-icon"><i class="fas fa-users"></i></div>
+              </div>
+              <h4>CSS NC2</h4>
+              <p class="cert-issuer">TESDA · 2019</p>
+              <p class="cert-desc">
+                National Certification II in Computer Systems Servicing —
+                hardware and OS troubleshooting.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== GALLERY ===== -->
+      <section id="gallery" class="section-alt">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-tag">06 / gallery</span>
+            <h2 class="section-title">Gallery</h2>
+          </header>
+          <div class="gallery-grid">
+            <figure class="gallery-item gi-large">
+              <img
+                src="Images/Personal.jpg"
+                alt="Personal Photo"
+                class="gallery-img"
+                loading="lazy"
+              />
+              <figcaption>Personal</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <img
+                src="Images/Campus.jpg"
+                alt="Campus Life"
+                class="gallery-img"
+                loading="lazy"
+              />
+              <figcaption>Campus</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <img
+                src="Images/Org.jpg"
+                alt="Organization Activities"
+                class="gallery-img"
+                loading="lazy"
+              />
+              <figcaption>Organization</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <img
+                src="Images/Hackathon.jpg"
+                alt="Hackathon Event"
+                class="gallery-img"
+                loading="lazy"
+              />
+              <figcaption>Events</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <img
+                src="Images/Service.jpg"
+                alt="Community Service"
+                class="gallery-img"
+                loading="lazy"
+              />
+              <figcaption>Community</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <img
+                src="Images/Recognition.jpg"
+                alt="Recognition Night"
+                class="gallery-img"
+                loading="lazy"
+              />
+              <figcaption>Awards</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <img
+                src="Images/Dev.jpg"
+                alt="Development Sessions"
+                class="gallery-img"
+                loading="lazy"
+              />
+              <figcaption>Coding</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <img
+                src="Images/Team.jpg"
+                alt="Team Projects"
+                class="gallery-img"
+                loading="lazy"
+              />
+              <figcaption>Teamwork</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== RESUME ===== -->
+      <section id="resume">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-tag">07 / resume</span>
+            <h2 class="section-title">Resume / CV</h2>
+          </header>
+          <div class="resume-layout">
+            <article class="card resume-main">
+              <div class="resume-row">
+                <div>
+                  <h3>Rolan Castillo Amoyo</h3>
+                  <p class="resume-sub">
+                    BS Information Technology · Full-Stack Developer &amp; AI
+                    Enthusiast
+                  </p>
+                </div>
+                <a
+                  href="Images/Rolan_Amoyo_CV_Template.pdf"
+                  download
+                  class="btn-primary"
+                >
+                  <i class="fas fa-file-arrow-down"></i> Download CV (PDF)
+                </a>
+              </div>
+              <div class="resume-divider"></div>
+              <div class="resume-sections">
+                <div class="resume-block">
+                  <h4><i class="fas fa-briefcase"></i> Experience</h4>
+                  <div class="resume-entry">
+                    <strong>Frontend Intern</strong> — StudioX
+                    <span class="resume-date">2024</span>
+                    <p>
+                      Designed and implemented product landing pages, improved
+                      load performance by 35%, and collaborated in agile
+                      sprints.
+                    </p>
+                  </div>
+                </div>
+                <div class="resume-block">
+                  <h4><i class="fas fa-address-book"></i> References</h4>
+                  <p class="text-muted">
+                    Mr. Lawrence Libar &amp; Ms. Ronalyn Goyo<br /><em
+                      >Available upon request</em
+                    >
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CONTACT ===== -->
+      <section id="contact" class="section-alt">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-tag">08 / contact</span>
+            <h2 class="section-title">Contact Me</h2>
+          </header>
+          <div class="contact-grid">
+            <article class="card contact-info">
+              <div class="card-label">contact.txt</div>
+              <h3>Let's Build Something</h3>
+              <p class="contact-tagline">
+                Open to internships, freelance projects, and collaborations.
+                Don't hesitate to reach out.
+              </p>
+              <div class="contact-links">
+                <a
+                  href="mailto:lancecastilloamoyo7@gmail.com"
+                  class="contact-link"
+                  ><i class="fas fa-envelope"></i
+                  ><span>lancecastilloamoyo7@gmail.com</span></a
+                >
+                <a href="tel:+639274303398" class="contact-link"
+                  ><i class="fas fa-phone"></i><span>+63 927 430 3398</span></a
+                >
+                <a
+                  href="https://linkedin.com/in/rolanamoyo"
+                  target="_blank"
+                  rel="noopener"
+                  class="contact-link"
+                  ><i class="fab fa-linkedin"></i><span>/in/rolanamoyo</span></a
+                >
+                <a
+                  href="https://github.com/Zion7143"
+                  target="_blank"
+                  rel="noopener"
+                  class="contact-link"
+                  ><i class="fab fa-github"></i><span>/itszion</span></a
+                >
+                <a href="#" class="contact-link"
+                  ><i class="fab fa-facebook"></i><span>Rolan Amoyo</span></a
+                >
+              </div>
+            </article>
+            <article class="card contact-form-card">
+              <div class="card-label">send_message.sh</div>
+              <form
+                class="contact-form"
+                action="mailto:lancecastilloamoyo7@gmail.com"
+                method="POST"
+                enctype="text/plain"
+              >
+                <div class="form-group">
+                  <label for="name">Name</label
+                  ><input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Your full name"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email</label
+                  ><input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="your@email.com"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="subject">Subject</label
+                  ><input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    placeholder="What's this about?"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="message">Message</label
+                  ><textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Your message here..."
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn-primary btn-full">
+                  Send Message <i class="fas fa-paper-plane"></i>
+                </button>
+              </form>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="logo-bracket">[</span>rolan<span class="logo-accent"
+            >.</span
+          >dev<span class="logo-bracket">]</span>
+        </div>
+        <div class="footer-socials">
+          <a
+            href="https://github.com/Zion7143"
+            target="_blank"
+            rel="noopener"
+            aria-label="GitHub"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a
+            href="https://linkedin.com/in/rolanamoyo"
+            target="_blank"
+            rel="noopener"
+            aria-label="LinkedIn"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        </div>
+        <p class="footer-copy">
+          © 2026 Rolan Castillo Amoyo &nbsp;·&nbsp; Crafted with
+          <i
+            class="fas fa-heart"
+            style="color: #00ff88; filter: drop-shadow(0 0 6px #00ff88)"
+          ></i>
+          &nbsp;·&nbsp; Last Updated: June 2026
+        </p>
+      </div>
+    </footer>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script>
+      /* --- Custom cursor glow --- */
+      const cursor = document.getElementById("cursorGlow");
+      document.addEventListener("mousemove", (e) => {
+        cursor.style.left = e.clientX + "px";
+        cursor.style.top = e.clientY + "px";
+      });
+      document
+        .querySelectorAll(
+          "a, button, .project-card, .cert-card, .gallery-item, .tool-badge",
+        )
+        .forEach((el) => {
+          el.addEventListener("mouseenter", () =>
+            cursor.classList.add("cursor-hover"),
+          );
+          el.addEventListener("mouseleave", () =>
+            cursor.classList.remove("cursor-hover"),
+          );
+        });
+
+      /* --- Modal lightbox --- */
+      function openModal(src, title, tech) {
+        const modal = document.getElementById("projectModal");
+        document.getElementById("modalImg").src = src;
+        document.getElementById("modalTitle").textContent = title;
+        document.getElementById("modalTech").textContent = tech;
+        modal.classList.add("active");
+        document.body.style.overflow = "hidden";
+      }
+      function closeModal() {
+        document.getElementById("projectModal").classList.remove("active");
+        document.body.style.overflow = "";
+      }
+      document
+        .getElementById("projectModal")
+        .addEventListener("click", function (e) {
+          if (e.target === this) closeModal();
+        });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeModal();
+      });
+
+      /* --- Scroll reveal (IntersectionObserver) --- */
+      const revealEls = document.querySelectorAll(
+        ".card, .tl-item, .cert-card, .gallery-item, .project-card",
+      );
+      const revealObs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("revealed");
+              revealObs.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1 },
+      );
+      revealEls.forEach((el) => {
+        el.classList.add("reveal-target");
+        revealObs.observe(el);
+      });
+
+      /* --- Animated skill bars on scroll --- */
+      const barFills = document.querySelectorAll(".bar-fill");
+      const barObs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("bar-animate");
+              barObs.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.3 },
+      );
+      barFills.forEach((b) => barObs.observe(b));
+
+      /* --- Active nav highlight on scroll --- */
+      const sections = document.querySelectorAll("section[id]");
+      const navLinks = document.querySelectorAll(".nav-links a");
+      const navObs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              navLinks.forEach((a) => a.classList.remove("nav-active"));
+              const active = document.querySelector(
+                `.nav-links a[href="#${entry.target.id}"]`,
+              );
+              if (active) active.classList.add("nav-active");
+            }
+          });
+        },
+        { threshold: 0.4 },
+      );
+      sections.forEach((s) => navObs.observe(s));
+    </script>
+  </body>
+</html>
